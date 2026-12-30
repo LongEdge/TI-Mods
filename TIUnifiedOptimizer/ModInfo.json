@@ -1,0 +1,12 @@
+{
+  "Id": "TIUnifiedOptimizer",
+  "DisplayName": "TI Unified Optimizer",
+  "Title": "TI Unified Optimizer",
+  "Author": "Local",
+  "Version": "2.1.0",
+  "ManagerVersion": "0.24.0.0",
+  "Requirements": [],
+  "AssemblyName": "TIUnifiedOptimizer.dll",
+  "EntryMethod": "TIUnifiedOptimizer.Main.Load",
+  "Description": "Independent fleet, formation, AI low-frame, invasion MC, diplomacy and full diagnostics modules."
+}
